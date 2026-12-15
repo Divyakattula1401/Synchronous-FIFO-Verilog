@@ -1,4 +1,4 @@
-<img width="1895" height="1078" alt="image" src="https://github.com/user-attachments/assets/0bd3809a-02d7-4d37-97f9-5ac0f49f59ce" /># Synchronous-FIFO-Verilog
+Synchronous-FIFO-Verilog
 Design and verification of a 4-bit width ,4-depth Synchronous FIFO(First In First Out) using Verilog HDL. Implements memory storage ,read/write pointers ,control logic and full/empty status flags.
 # Synchronous FIFO Design Using Verilog HDL
 
